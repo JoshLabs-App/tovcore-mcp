@@ -1,12 +1,19 @@
 {
   "name": "tovcore",
+  "displayName": "TovCore",
   "version": "2.1.11",
   "description": "Search 42,986 theologically reviewed Christian worship songs, look up songs by Bible book, and plan Sunday worship setlists.",
   "author": {
-    "name": "TovCore",
+    "name": "JoshLabs",
     "email": "hello@tovcore.com",
     "url": "https://tovcore.com"
   },
   "homepage": "https://tovcore.com/mcp/",
+  "repository": "https://github.com/JoshLabs-App/tovcore-mcp",
+  "supportUrl": "https://tovcore.com/support",
+  "privacyPolicyUrl": "https://tovcore.com/privacy",
+  "termsOfServiceUrl": "https://tovcore.com/terms",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["worship", "christian", "hymns", "bible", "theology", "mcp"],
   "license": "MIT"
 }
