@@ -1,0 +1,17 @@
+{
+  "name": "tovcore",
+  "owner": {
+    "name": "TovCore",
+    "email": "hello@tovcore.com"
+  },
+  "plugins": [
+    {
+      "name": "tovcore",
+      "source": "./claude-cloud",
+      "description": "Search 42,986 theologically reviewed worship songs, match songs by Scripture, and plan worship setlists."
+    }
+  ],
+  "metadata": {
+    "description": "Official TovCore remote Cloud MCP integration."
+  }
+}

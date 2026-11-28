@@ -1,0 +1,11 @@
+{
+  "name": "tovcore",
+  "version": "2.1.11",
+  "description": "Search 42,986 theologically reviewed Christian worship songs, look up songs by Bible book, and plan Sunday worship setlists.",
+  "mcpServers": {
+    "tovcore": {
+      "httpUrl": "https://tovcore.com/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
